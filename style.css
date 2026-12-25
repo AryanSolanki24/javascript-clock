@@ -1,0 +1,78 @@
+
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main page */
+body {
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Clock container */
+.clock-container {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 45px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    width: 90%;
+    max-width: 500px;
+}
+
+/* Heading */
+h1 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* Time display */
+#clock {
+    color: #00e5ff;
+    font-size: 65px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-shadow: 0 0 20px rgba(0, 229, 255, 0.5);
+}
+
+/* AM/PM */
+#ampm {
+    color: #ffcc70;
+    font-size: 22px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Date display */
+#date {
+    color: #ffffff;
+    font-size: 18px;
+    margin-top: 25px;
+    opacity: 0.85;
+}
+
+/* Mobile responsive design */
+@media (max-width: 480px) {
+
+    .clock-container {
+        padding: 25px;
+    }
+
+    #clock {
+        font-size: 42px;
+        letter-spacing: 2px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
